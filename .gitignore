@@ -1,0 +1,16 @@
+# Java
+*.class
+bin/
+out/
+target/
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Operating System
+.DS_Store
+Thumbs.db
